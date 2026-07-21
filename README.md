@@ -38,7 +38,7 @@ REST API test suite — status codes, schema validation, HTTP auth, and negative
 `Playwright APIRequestContext` `REST API` `Node.js`
 
 **[qa-portfolio](https://github.com/jfeliz01/qa-portfolio)**  
-QA documentation: test plan, 21 test cases, 6 real-world bug reports,
+QA documentation: test plan, 21 test cases, 6 sanitized QA case studies,
 smoke and regression checklists.  
 `Test Cases` `Bug Reports` `Test Planning` `Checklists`
 
